@@ -1,0 +1,143 @@
+<html lang="en"><head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+		<title>Parking Pass Validator</title>
+
+		<!-- Bootstrap -->
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+		<style>
+			.valid {
+				background-color: rgb(49, 159, 100);
+			}
+			.expired {
+				background-color: rgb(236, 64, 96);
+			}
+			.inactive {
+				background-color: rgb(236, 176, 64);
+			}
+			.valid .expired-title,
+			.valid .glyphicon-remove,
+			.valid .inactive-title,
+			.valid #inactive,
+			.valid #startdate {
+				display: none;
+			}
+			.expired .valid-title,
+			.expired .glyphicon-ok,
+			.expired .inactive-title,
+			.expired #inactive,
+			.expired #startdate {
+				display: none;
+			}
+			.inactive .valid-title,
+			.inactive .expired-title,
+			.inactive .glyphicon-ok,
+			.inactive #date,
+			.inactive #season {
+				display: none;
+			}
+			.pass {
+				font-size: 24px;
+				color: #fff;
+				width: 100%;
+				max-width: 900px;
+				padding: 40px 20px;
+				margin: 0 auto;
+				text-align: center;
+				line-height: 1;
+				letter-spacing: 1px;
+			}
+			.valid .glyphicon {
+				color: rgb(49, 159, 100);
+			}
+			.expired .glyphicon {
+				color: rgb(236, 64, 96);
+			}
+			.inactive .glyphicon {
+				color: rgb(236, 176, 64);
+			}
+			.box {
+				background-color: #fff;
+				color: #666;
+				padding: 40px 20px 50px 20px;
+				border-radius: 30px;
+			}
+			.line {
+				margin-bottom: 40px;
+			}
+			.line.icon {
+				font-size: 80px;
+			}
+			.line .title {
+				font-size: 16px;
+				margin-bottom: 10px;
+				text-transform: uppercase;
+			}
+			.line .desc {
+				font-size: 22px;
+				font-weight: 600;
+				margin: 0px;
+				color: #000;
+			}
+			.pass .line:last-child {
+				margin-bottom: 0px;
+			}
+			.line .locations {
+				line-height: 1.2;
+			}
+			.line .font-big {
+				font-size: 22px;
+				font-weight: 600;
+			}
+			.line .font-plate {
+				font-size: 40px;
+				letter-spacing: 3px;
+			}
+			.line .font-plate span {
+				padding-bottom: 5px;
+				border-bottom: 1px solid #eee;
+			}
+		</style>
+	</head>
+	<body class="valid">
+		<div class="pass">
+			<div class="line">
+				<p class="title valid-title font-big">Abbonamento Valido</p>
+				<p class="title expired-title font-big">Abbonamento Scaduto</p>
+				<p class="title inactive-title font-big">Non Attivo</p>
+			</div>
+			<div class="box">
+				<div class="line icon">
+					<span class="glyphicon glyphicon-ok" aria-hidden="true"></span>
+					<span class="glyphicon glyphicon-remove" aria-hidden="true"></span>
+				</div>
+				<div class="line">
+					<p class="title valid-title hide">Scade Il</p>
+					<p class="title expired-title">Scaduto Il</p>
+					<p class="title valid-title ">Validità</p>
+					<p class="title inactive-title">Si Attiva Il</p>
+					<p class="desc hide" id="date"></p>
+					<p class="desc " id="season">STAGIONALE<br>2025/26</p>
+					<p class="desc" id="startdate">12/06/2026 00:00</p>
+				</div>
+				<div class="line">
+					<p class="title">Valido Per</p>
+					<p class="desc " id="allParking">Tutti i Parcheggi</p>
+					<p class="desc locations hide" id="workParking">Porto Cervo Centro<br>Baia Sardinia Centro</p>
+				</div>
+				<div class="line">
+					<p class="title">Targa</p>
+					<p class="desc font-plate" id="licensePlate"><span>DN724NZ</span></p>
+				</div>
+			</div>
+		</div>
+
+		<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+		<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+		<!-- Include all compiled plugins (below), or include individual files as needed -->
+		<script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+	
+</body></html>
